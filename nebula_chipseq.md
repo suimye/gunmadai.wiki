@@ -22,8 +22,7 @@ ChIP-seqコースの方のページです。ChIP-seq解析をnebulaで実施し�
 
 
 ## 2. <a name="neblaAccount">neblaアカウントの作成と下準備</a>
-
-#### まずはneblaアカウントを作ります。nebulaにアクセスして、画像に従って、アカウントを作成してください。右上の「User」をクリックして、「Register」をクリックします。Emailアドレス、パスワード、名前を入力してから「Submit」をクリックします。そのままlogin Home(だったっけかな)をクリックして、作成したアカウントでログインします。
+ まずはneblaアカウントを作ります。[nebula](http://nebula.curie.fr/)にアクセスして、画像に従って、アカウントを作成してください。右上の「User」をクリックして、「Register」をクリックします。Emailアドレス、パスワード、名前を入力してから「Submit」をクリックします。そのままlogin Home(だったっけかな)をクリックして、作成したアカウントでログインします。
 
 [nebula](http://nebula.curie.fr/)
 
@@ -159,9 +158,3 @@ Annotated Peaksは、遺伝子-転写因子の情報が得られるので、ダ�
 ## motif discovery analysis
 
 転写因子の解析といえば、転写因子結合モチーフの発見とその検索がある。解析方法については、[以前のAJACSのページ、4つめの解析](https://github.com/suimye/NGS_handson2015/wiki/PeakCallAndMDA)を参照してください。
-
-  
-  
-  
-  
-  
