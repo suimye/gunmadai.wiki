@@ -63,14 +63,14 @@ start using this historyをクリック
 
 
 
-## <a name="#maq">3. mapping結果の統計情報をみる</a>
+## <a name="maq">3. mapping結果の統計情報をみる</a>
 
 SAMToolsのflagstatはSAM flagを参照して、mappingされたか否か、paired endの両方のreadがちゃんとmappingされたかなどを調べることができる。SAMTools -> flagstatをクリックし、ファイルを選び実行してみてください。実行結果は、右のhistoryに **flagstat on data~**というtxtファイルがグリーンで表示される。そのファイル名をくりっくすると、下図のように白い欄に内約がでてくる。duplicateの状況や、mapped qualityの状況を確認しながら、必要であれば**SAMToolsのFilter BAM**を使って、filteringを考える。ChIP-seqのMAQ（マッピングクオリティ）は、場合によるが>20-25ぐらいを設定している論文が多い。
 
 
 [![https://gyazo.com/f15def536a9e749c75c8e866b1865ac1](https://i.gyazo.com/f15def536a9e749c75c8e866b1865ac1.png)](https://gyazo.com/f15def536a9e749c75c8e866b1865ac1)
 
-##  <a name="PeakCalling">PeakCalling</a>
+##  <a name="4. PeakCalling">PeakCalling</a>
 readの山を検出するアルゴリズムを用いて、抗体によって濃縮された領域を決定する。今回は、転写因子の結合解析に広く利用されているMACSを利用する。PeakCalling->MACSを選択する。
 
 - experiment name: pax7_macs
