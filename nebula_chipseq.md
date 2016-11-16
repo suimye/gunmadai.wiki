@@ -22,7 +22,7 @@ ChIP-seqコースの方のページです。ChIP-seq解析をnebulaで実施し�
 
 
 ## 2. <a name="neblaAccount">neblaアカウントの作成と下準備</a>
- まずはneblaアカウントを作ります。[nebula](http://nebula.curie.fr/)にアクセスして、画像に従って、アカウントを作成してください。右上の「User」をクリックして、「Register」をクリックします。Emailアドレス、パスワード、名前を入力してから「Submit」をクリックします。そのままlogin Home(だったっけかな)をクリックして、作成したアカウントでログインします。
+ まずはneblaアカウントを作ります。[nebula](http://nebula.curie.fr/)にアクセスして、画像に従って、アカウントを作成してください。右上の「User」をクリックして、「Register」をクリックします。Emailアドレス、パスワード、名前を入力してから「Submit」をクリックします。そのままlogin Homeをクリックして、作成したアカウントでログインします。
 
 [nebula](http://nebula.curie.fr/)
 
